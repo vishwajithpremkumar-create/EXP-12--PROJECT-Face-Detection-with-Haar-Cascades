@@ -20,8 +20,8 @@ To implement image processing and object detection techniques using Python and O
 
 ## Developed By
 
-- **Name:** SHRIVARSHAN P G
-- **Register No:** 212225240146
+- **Name:** VISHWAJITH P
+- **Register No:** 212225220122
 
 ---
 
