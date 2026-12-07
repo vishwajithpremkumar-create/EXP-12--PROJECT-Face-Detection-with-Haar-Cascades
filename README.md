@@ -317,17 +317,6 @@ plt.axis("off")
 plt.show()
 ```
 
-### Required Input Files
-
-- `sv.jpeg` – Input image
-- `deploy.prototxt` – MobileNet-SSD configuration file
-- `mobilenet_iter_73000.caffemodel` – Pretrained model weights
-
-### MobileNet-SSD Reference
-
-[MobileNet-SSD GitHub Repository](https://github.com/chuanqi305/MobileNet-SSD)
-
----
 
 ## Output
 
