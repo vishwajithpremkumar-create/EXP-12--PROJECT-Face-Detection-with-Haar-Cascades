@@ -333,28 +333,27 @@ plt.show()
 
 ### I) Input Image 
 
-<img width="647" height="412" alt="image" src="https://github.com/user-attachments/assets/e16f671b-882a-4ced-9be6-14054417256f" />
+<img width="303" height="515" alt="image" src="https://github.com/user-attachments/assets/1da9a024-6ffc-4f36-bcb2-dca4909be910" />
 
 
 ### II) ROI Segmentation Using Bitwise AND
 
-<img width="670" height="425" alt="image" src="https://github.com/user-attachments/assets/24375f22-42ad-43d7-ae8d-d3e486ee344b" />
-
+<img width="322" height="527" alt="image" src="https://github.com/user-attachments/assets/2ca76573-153d-486a-880a-2b71e717c39d" />
 
 ### III) Handwriting Detection
 
-<img width="655" height="417" alt="image" src="https://github.com/user-attachments/assets/8da9d32f-c132-4b71-82af-cd7a54c5acf6" />
+<img width="267" height="511" alt="image" src="https://github.com/user-attachments/assets/c622d3ff-df82-460c-9162-4bd8d4a6f4e4" />
 
 
 ### IV) Object Detection Using MobileNet-SSD
 
-<img width="657" height="507" alt="image" src="https://github.com/user-attachments/assets/d9ca0ff0-d6cc-405e-b548-5fc6ae06af68" />
+<img width="703" height="417" alt="image" src="https://github.com/user-attachments/assets/d2bc4d30-aa55-4e0c-9106-3e26f791c19c" />
+
 
 
 ### V) Canny Edge Detection
 
-<img width="667" height="425" alt="image" src="https://github.com/user-attachments/assets/9570c2ee-e80f-4f02-aea4-910a1c8248c6" />
-
+<img width="353" height="537" alt="image" src="https://github.com/user-attachments/assets/30477262-7a36-4aaa-bbdb-df85a4dffd04" />
 
 
 ---
